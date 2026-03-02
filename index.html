@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Bento grid</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: auto auto auto auto;
+      grid-gap: 20px;
+      justify-content: center;
+      background-color:  whitesmoke;
+      max-width: 1440px;
+
+      div {
+      padding: 60px;
+      justify-content: center;
+      border-radius: 10px;
+      }
+
+     .item1 {
+        grid-row-start: 1;
+        grid-row-end: 2;
+        height: 75%;
+        width: 130px;
+        padding-inline-start: 30px;
+        padding-top: 35px;
+        background:  hsl(31, 66%, 93%);
+
+      }
+
+      .quicker{
+        color: hsl(256, 67%, 59%);
+      }
+    
+      .item2 {
+        grid-column-start: 2;
+        grid-column-end: 4;
+        width: 327px;
+        text-align: center;
+        height: 70%;
+        padding-top: 10px;
+        background-color: hsl(256, 67%, 59%);
+        align-items: end;
+        align-content: end;
+
+      }
+
+      .social{
+      color: hsl(0, 0%, 100%);
+
+    }
+
+    .fi{
+      color: hsl(39, 100%, 71%);
+    }
+    
+    .fh{
+      color: hsl(0, 0%, 100%);
+    }
+
+      .item3 {
+        grid-column-start: 4;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 3;
+        width: 130px;
+        overflow: hidden;
+        padding-inline-start: 30px;
+        height: 85%;
+        padding-top: 20px;
+        background: hsl(254, 88%, 90%);
+        
+      }
+
+      .item4 {
+        grid-row-start: 2;
+        grid-row-end: 4;
+        height: 70%;
+        width: 130px;
+        padding-inline-start: 30px;
+        padding-top: 5px;
+        margin-top: 30px;
+        background: hsl(39, 100%, 71%);
+      }
+
+      .item8 {
+        grid-column-start: 3;
+        grid-column-end: 5;
+        display: flex;
+        width: 350px;
+        padding-inline-start: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        height: 60%;
+        margin-left: 25px;
+        background-color: hsl(256, 67%, 59%);
+      }
+    .h28{
+      color: white;
+      
+
+    }
+
+      .item5{
+        width: 148px;
+        overflow: hidden;
+        height: 140px;
+        padding-top: 30px;
+        padding-inline-start: 20px;
+        padding-right: 45px;
+        background: hsl(0, 0%, 100%);
+        
+
+      }
+
+      .item6{
+        width: 150px;
+        overflow: hidden;
+        height: 160px;
+        padding-top: 10px;
+        padding-inline-start: 30px;
+        padding-right: 30px;
+        background: hsl(39, 100%, 71%);
+      }
+
+      .item7{
+        width: 150px;
+        height: 52%;
+        padding-top: 5px;
+        padding-inline-start: 30px;
+        padding-right: 30px;
+        background: hsl(0, 0%, 100%);
+    }
+
+      .h17{
+        font-size: 40px;
+      }
+  }
+
+   @media (max-width:375px) {
+    main{
+      display: grid;
+      grid-template-columns: auto;
+    }
+    
+   }
+  
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="item1">
+      <h2>Create and schedule content <span class="quicker">quicker.</span></h2>
+      <img src="./illustration-create-post.webp" alt="" width="150">
+    </div>
+
+    <div class="item2">
+      <h1 class="social">Social Media <span class="fi">10x</span> Faster with AI</h1>
+      <img src="./illustration-five-stars.webp" alt="" width="100">
+      <p class="fh">Over 4,000 5-star reviews</p>
+    </div>
+    <div class="item3">
+      <h2>Schedule to social media.</h2>
+      <img src="./illustration-schedule-posts.webp" alt="" width="300">
+      <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+    </div>
+    <div class="item4">
+      <h2>Write your content using AI.</h2>
+      <img src="./illustration-ai-content.webp" alt="" width="180">
+    </div>
+    <div class="item5">
+      <img src="./illustration-multiple-platforms.webp" alt="" width="263">
+      <h2>Manage multiple accounts and platforms.</h2>
+    </div>
+    <div class="item6">
+      <h2>Maintain a consistent posting schedule.</h2>
+      <img src="./illustration-consistent-schedule.webp" alt="" width="153">
+    </div>
+    <div class="item7">
+      <h1 class="h17">>56%</h1>
+      <p>faster audience growth</p>
+      <img src="./illustration-audience-growth.webp" alt="" width="130">
+    </div>
+    <div class="item8">
+      <img src="./illustration-grow-followers.webp" alt="" width="190">
+      <h2 class="h28">Grow followers with non-stop content.</h2>
+    </div>
+  </main>
+</body>
+
+</html>
+
+
+
+<!--Social Media 10x Faster with AI
+  Over 4,000 5-star reviews
+
+  Manage multiple accounts and platforms.
+
+  Maintain a consistent posting schedule.
+
+  Schedule to social media.
+  Optimize post timings to publish content at the perfect time for your audience.
+  
+  Grow followers with non-stop content.
+
+  >56% faster audience growth
+  
+  Create and schedule content quicker.
+
+  Write your content using AI.
+
+  <!--<div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+
+  
